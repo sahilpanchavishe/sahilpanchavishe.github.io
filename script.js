@@ -29,7 +29,7 @@ const jobs=[
  ['May – July 2025 · Xion Multiventures','Trading Analyst Intern','I implemented Black–Scholes pricing in Python and built Excel forecasts using regression and correlation analysis. I also studied Value at Risk and stop-loss strategies.']
 ]
 const cards=items=>'<div class="grid">'+items.map(([tag,title,body,action=''])=>'<div class="card"><small>'+tag+'</small><h3>'+title+'</h3><p>'+body+'</p>'+action+'</div>').join('')+'</div>'
-const intro='<div class="row"><img src="profile.jpg" alt="Sahil Panchavishe"><div><h2>Sahil Panchavishe</h2>COEP Technological University · Pune, India</div></div><p>B.Tech in Mechanical Engineering · Class of 2027 · <b>8.72 CGPA</b></p>'
+const intro='<div class="row"><img src="profile.jpg" alt="Sahil Panchavishe"><div><h2>Sahil Panchavishe</h2>COEP Technological University · Pune, India</div></div><p>B.Tech in Robotics and AI · Class of 2027 · <b>8.72 CGPA</b></p>'
 const research='Low-Cost Gesture Guided Swarm Control Using MediaPipe and Decentralized Behavior'
 const shorts=[
  ['pWyy_Rgmqxw','Shrimant Dagdusheth Halwai Ganpati'],
